@@ -1,0 +1,8 @@
+{
+  "dependencies": [
+    "microsoft-windows-implemention-library",
+    "microsoft-ui-xaml",
+    "cppwinrt",
+    "windows-sdk"
+  ]
+}
